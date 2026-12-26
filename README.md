@@ -1,4 +1,4 @@
-# Reproducing a dexamethasone RNA-seq result in Python
+# Reproducing a dexamethasone RNA-seq result 
 
 A partial reproduction of Himes et al. (2014), *PLOS ONE*: "RNA-Seq transcriptome profiling identifies CRISPLD2 as a glucocorticoid responsive gene that modulates cytokine function in airway smooth muscle cells".
 
